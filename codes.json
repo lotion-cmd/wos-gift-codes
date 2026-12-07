@@ -1,22 +1,24 @@
 {
-  "updated": "2026-12-07 23:36 JST",
+  "updated": "2026-12-08 00:00 JST",
   "codes": [
     {
+      "code": "NinjaDay",
+      "rewards": "報酬情報を確認してください",
+      "deadline": null,
+      "note": null,
+      "verified": true,
+      "addedAt": "2026-12-08T00:00:00+09:00"
+    },
+    {
+      "code": "WOS27TGS",
+      "rewards": "報酬情報を確認してください",
+      "deadline": null,
+      "note": null,
+      "verified": true,
+      "addedAt": "2026-12-08T00:00:00+09:00"
+    },
+    {
       "code": "gogoWOS",
-      "rewards": "報酬情報を確認してください",
-      "deadline": null,
-      "note": null,
-      "verified": false
-    },
-    {
-      "code": "GuDokYTKOR",
-      "rewards": "報酬情報を確認してください",
-      "deadline": null,
-      "note": null,
-      "verified": false
-    },
-    {
-      "code": "OFFICIALSTORE",
       "rewards": "報酬情報を確認してください",
       "deadline": null,
       "note": null,

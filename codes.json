@@ -1,12 +1,13 @@
 {
-  "updated": "2026-12-10 13:22 JST",
+  "updated": "2026-12-10 13:30 JST",
   "codes": [
     {
-      "code": "NinjaDay",
+      "code": "WOS27TGS",
       "rewards": "報酬情報を確認してください",
       "deadline": null,
       "note": null,
-      "verified": false
+      "verified": true,
+      "addedAt": "2026-12-10T13:30:00+09:00"
     },
     {
       "code": "gogoWOS",

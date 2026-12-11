@@ -1,20 +1,4 @@
 {
-  "updated": "2026-12-11 05:00 JST",
-  "codes": [
-    {
-      "code": "WOS27TGS",
-      "rewards": "報酬情報を確認してください",
-      "deadline": null,
-      "note": null,
-      "verified": true,
-      "addedAt": "2026-12-11T05:00:00+09:00"
-    },
-    {
-      "code": "gogoWOS",
-      "rewards": "報酬情報を確認してください",
-      "deadline": null,
-      "note": null,
-      "verified": false
-    }
-  ]
+  "updated": "2026-12-11 19:01 JST",
+  "codes": []
 }

@@ -1,21 +1,12 @@
 {
-  "updated": "2026-12-22 09:30 JST",
+  "updated": "2026-12-22 15:21 JST",
   "codes": [
     {
-      "code": "WOS27TGS",
+      "code": "WINTER1219",
       "rewards": "報酬情報を確認してください",
       "deadline": null,
       "note": null,
-      "verified": true,
-      "addedAt": "2026-12-22T09:00:00+09:00"
-    },
-    {
-      "code": "gogoWOS",
-      "rewards": "報酬情報を確認してください",
-      "deadline": null,
-      "note": null,
-      "verified": true,
-      "addedAt": "2026-12-22T09:00:00+09:00"
+      "verified": false
     }
   ]
 }

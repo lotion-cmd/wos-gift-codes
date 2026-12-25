@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-25 16:30 JST",
+  "updated": "2026-12-25 17:00 JST",
   "codes": [
+    {
+      "code": "HappyXmas26",
+      "rewards": "報酬情報を確認してください",
+      "deadline": null,
+      "note": null,
+      "verified": true,
+      "addedAt": "2026-12-25T17:00:00+09:00"
+    },
     {
       "code": "Winter26",
       "rewards": "報酬情報を確認してください",

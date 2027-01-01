@@ -1,37 +1,4 @@
 {
-  "updated": "2027-01-01 19:00 JST",
-  "codes": [
-    {
-      "code": "Bye2026",
-      "rewards": "報酬情報を確認してください",
-      "deadline": null,
-      "note": null,
-      "verified": true,
-      "addedAt": "2027-01-01T19:00:00+09:00"
-    },
-    {
-      "code": "JESSIE1230",
-      "rewards": "報酬情報を確認してください",
-      "deadline": null,
-      "note": null,
-      "verified": true,
-      "addedAt": "2027-01-01T19:00:00+09:00"
-    },
-    {
-      "code": "WOS27TGS",
-      "rewards": "報酬情報を確認してください",
-      "deadline": null,
-      "note": null,
-      "verified": true,
-      "addedAt": "2027-01-01T19:00:00+09:00"
-    },
-    {
-      "code": "gogoWOS",
-      "rewards": "報酬情報を確認してください",
-      "deadline": null,
-      "note": null,
-      "verified": true,
-      "addedAt": "2027-01-01T19:00:00+09:00"
-    }
-  ]
+  "updated": "2027-01-02 03:03 JST",
+  "codes": []
 }

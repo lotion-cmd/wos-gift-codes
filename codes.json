@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 07:00 JST",
+  "updated": "2027-01-01 09:00 JST",
   "codes": [
     {
       "code": "Bye2026",
@@ -11,14 +11,6 @@
     },
     {
       "code": "JESSIE1230",
-      "rewards": "報酬情報を確認してください",
-      "deadline": null,
-      "note": null,
-      "verified": true,
-      "addedAt": "2027-01-01T07:00:00+09:00"
-    },
-    {
-      "code": "WOS2027",
       "rewards": "報酬情報を確認してください",
       "deadline": null,
       "note": null,
